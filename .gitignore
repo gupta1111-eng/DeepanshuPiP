@@ -1,0 +1,49 @@
+# Xcode
+DerivedData/
+build/
+*.xcworkspace
+*.xcuserstate
+*.xcuserdata
+*.xccheckout
+*.moved-aside
+*.xcscmblueprint
+
+# Swift Package Manager
+.swiftpm/
+.build/
+Packages/
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Carthage
+Carthage/Build/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Code Coverage
+*.xccoverage
+*.profdata
+
+# IDE
+*.idea/
+*.DS_Store
+*.swp
+*.swo
+
+# Archives
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# User-specific files
+*.env
+*.local
+
+# Other
+*.orig
